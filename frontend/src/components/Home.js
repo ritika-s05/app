@@ -448,9 +448,9 @@ const Home = () => {
                 Publications
               </h3>
               {mockData.publications.map((pub, index) => (
-                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-teal-500/50 transition-colors mb-4">
+                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-colors mb-4">
                   <CardContent className="p-6">
-                    <h4 className="text-lg font-semibold text-teal-400 mb-2">{pub.title}</h4>
+                    <h4 className="text-lg font-semibold text-pink-400 mb-2">{pub.title}</h4>
                     <p className="text-gray-300 mb-2">{pub.journal}</p>
                     <p className="text-gray-400 text-sm mb-3">{pub.date}</p>
                     <p className="text-gray-300 text-sm">{pub.description}</p>
