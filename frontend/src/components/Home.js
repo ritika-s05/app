@@ -216,9 +216,9 @@ const Home = () => {
             <div className="space-y-6">
               <div className="flex items-center space-x-4 mb-6">
                 <div className="flex space-x-2">
-                  <Brain className="text-pink-400" size={24} />
+                  <Brain className="text-pink-300" size={24} />
                   <BarChart3 className="text-orange-400" size={24} />
-                  <Code className="text-pink-400" size={24} />
+                  <Code className="text-pink-300" size={24} />
                 </div>
                 <h3 className="text-2xl font-semibold">AI & Data Specialist</h3>
               </div>
