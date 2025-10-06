@@ -90,17 +90,17 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #e91e63;
+  background: #c2185b;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #c2185b;
+  background: #ad1457;
 }
 
 /* Text selection */
 ::selection {
-  background-color: #e91e63;
+  background-color: #c2185b;
   color: white;
 }
 
