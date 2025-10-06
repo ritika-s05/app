@@ -183,7 +183,7 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up-delay-4">
             <Button 
               onClick={() => scrollToSection('projects')}
-              className="bg-gradient-to-r from-pink-600 to-orange-600 hover:from-pink-700 hover:to-orange-700 text-white px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300 shadow-lg shadow-pink-500/25"
+              className="bg-gradient-to-r from-pink-700 to-orange-600 hover:from-pink-800 hover:to-orange-700 text-white px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300 shadow-lg shadow-pink-600/25"
             >
               View My Work
               <ChevronRight className="ml-2" size={20} />
