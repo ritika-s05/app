@@ -410,7 +410,7 @@ const Home = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {Object.entries(mockData.skills).map(([category, data], index) => (
-              <Card key={category} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-colors hover:shadow-lg hover:shadow-pink-500/10">
+              <Card key={category} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-colors hover:shadow-lg hover:shadow-pink-500/10">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold text-white mb-4">{category}</h3>
                   <div className="space-y-4">
