@@ -358,7 +358,7 @@ const Home = () => {
             <TabsContent value="all">
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {mockData.projects.map((project) => (
-                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-teal-500/50 transition-all duration-300 hover:transform hover:scale-105 group">
+                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
                     <div className="relative overflow-hidden">
                       <img
                         src={project.image}
@@ -366,12 +366,12 @@ const Home = () => {
                         className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-                      <Badge className={`absolute top-4 right-4 ${project.featured ? 'bg-teal-600' : 'bg-gray-600'}`}>
+                      <Badge className={`absolute top-4 right-4 ${project.featured ? 'bg-pink-600' : 'bg-gray-600'}`}>
                         {project.category}
                       </Badge>
                     </div>
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-teal-400 transition-colors">
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-400 transition-colors">
                         {project.title}
                       </h3>
                       <p className="text-gray-300 mb-4 line-clamp-3">{project.description}</p>
@@ -383,11 +383,11 @@ const Home = () => {
                         ))}
                       </div>
                       <div className="flex justify-between">
-                        <Button variant="ghost" size="sm" className="text-teal-400 hover:text-teal-300">
+                        <Button variant="ghost" size="sm" className="text-pink-400 hover:text-pink-300">
                           <Github className="mr-2" size={16} />
                           Code
                         </Button>
-                        <Button variant="ghost" size="sm" className="text-cyan-400 hover:text-cyan-300">
+                        <Button variant="ghost" size="sm" className="text-orange-400 hover:text-orange-300">
                           <ExternalLink className="mr-2" size={16} />
                           Demo
                         </Button>
