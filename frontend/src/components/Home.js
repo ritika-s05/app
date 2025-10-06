@@ -209,7 +209,7 @@ const Home = () => {
       <section id="about" className="py-20 bg-gray-800/50">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-4xl font-bold text-center mb-16">
-            About <span className="text-pink-400">Me</span>
+            About <span className="text-pink-300">Me</span>
           </h2>
           
           <div className="grid md:grid-cols-2 gap-12 items-center">
