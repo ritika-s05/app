@@ -240,8 +240,8 @@ const Home = () => {
                   <div className="text-3xl font-bold text-orange-400">7+</div>
                   <div className="text-gray-400">Major Projects</div>
                 </div>
-                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-pink-500/20 hover:border-pink-500/40 transition-colors">
-                  <div className="text-3xl font-bold text-pink-400">2</div>
+                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-pink-600/20 hover:border-pink-600/40 transition-colors">
+                  <div className="text-3xl font-bold text-pink-300">2</div>
                   <div className="text-gray-400">IEEE Publications</div>
                 </div>
                 <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-orange-500/20 hover:border-orange-500/40 transition-colors">
