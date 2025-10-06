@@ -352,7 +352,7 @@ const Home = () => {
               <TabsTrigger value="all">All</TabsTrigger>
               <TabsTrigger value="AI/ML">AI/ML</TabsTrigger>
               <TabsTrigger value="Analytics">Analytics</TabsTrigger>
-              <TabsTrigger value="Other">Other</TabsTrigger>
+              <TabsTrigger value="Visualization">Visualization</TabsTrigger>
             </TabsList>
             
             <TabsContent value="all">
