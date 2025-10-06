@@ -405,7 +405,7 @@ const Home = () => {
       <section id="skills" className="py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-4xl font-bold text-center mb-16">
-            Skills & <span className="text-teal-400">Expertise</span>
+            Skills & <span className="text-pink-400">Expertise</span>
           </h2>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
