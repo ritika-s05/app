@@ -159,7 +159,7 @@ const Home = () => {
             <img
               src={mockData.personal.image}
               alt={mockData.personal.name}
-              className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-pink-400 shadow-2xl shadow-pink-500/20 hover:scale-105 transition-transform duration-300"
+              className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-pink-300 shadow-2xl shadow-pink-600/20 hover:scale-105 transition-transform duration-300"
             />
           </div>
           
