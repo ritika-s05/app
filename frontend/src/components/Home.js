@@ -293,7 +293,7 @@ const Home = () => {
       <section id="experience" className="py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-4xl font-bold text-center mb-16">
-            Professional <span className="text-teal-400">Experience</span>
+            Professional <span className="text-pink-400">Experience</span>
           </h2>
           
           <div className="space-y-8">
