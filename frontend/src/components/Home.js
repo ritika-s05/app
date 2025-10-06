@@ -172,7 +172,7 @@ const Home = () => {
             {mockData.personal.title}
           </h2>
           
-          <p className="text-xl text-pink-300 mb-8 animate-slide-up-delay-2">
+          <p className="text-xl text-pink-200 mb-8 animate-slide-up-delay-2">
             {mockData.personal.tagline}
           </p>
           
