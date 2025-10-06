@@ -232,20 +232,20 @@ const Home = () => {
               </p>
               
               <div className="grid grid-cols-2 gap-4 mt-8">
-                <div className="text-center p-4 bg-gray-900/50 rounded-lg">
-                  <div className="text-3xl font-bold text-teal-400">2+</div>
+                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-pink-500/20 hover:border-pink-500/40 transition-colors">
+                  <div className="text-3xl font-bold text-pink-400">2+</div>
                   <div className="text-gray-400">Years Experience</div>
                 </div>
-                <div className="text-center p-4 bg-gray-900/50 rounded-lg">
-                  <div className="text-3xl font-bold text-cyan-400">6+</div>
+                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-orange-500/20 hover:border-orange-500/40 transition-colors">
+                  <div className="text-3xl font-bold text-orange-400">7+</div>
                   <div className="text-gray-400">Major Projects</div>
                 </div>
-                <div className="text-center p-4 bg-gray-900/50 rounded-lg">
-                  <div className="text-3xl font-bold text-teal-400">2</div>
+                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-pink-500/20 hover:border-pink-500/40 transition-colors">
+                  <div className="text-3xl font-bold text-pink-400">2</div>
                   <div className="text-gray-400">IEEE Publications</div>
                 </div>
-                <div className="text-center p-4 bg-gray-900/50 rounded-lg">
-                  <div className="text-3xl font-bold text-cyan-400">90%+</div>
+                <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-orange-500/20 hover:border-orange-500/40 transition-colors">
+                  <div className="text-3xl font-bold text-orange-400">90%+</div>
                   <div className="text-gray-400">Model Accuracy</div>
                 </div>
               </div>
