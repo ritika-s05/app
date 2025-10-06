@@ -298,19 +298,19 @@ const Home = () => {
           
           <div className="space-y-8">
             {mockData.experience.map((exp, index) => (
-              <Card key={exp.id} className="bg-gray-900/50 border-gray-700 hover:border-teal-500/50 transition-all duration-300 hover:transform hover:scale-[1.02]">
+              <Card key={exp.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-all duration-300 hover:transform hover:scale-[1.02] hover:shadow-lg hover:shadow-pink-500/10">
                 <CardContent className="p-8">
                   <div className="flex flex-col md:flex-row md:items-center justify-between mb-6">
                     <div>
                       <h3 className="text-2xl font-bold text-white mb-2">{exp.title}</h3>
-                      <p className="text-xl text-teal-400 mb-1">{exp.company}</p>
+                      <p className="text-xl text-pink-400 mb-1">{exp.company}</p>
                       <div className="flex items-center text-gray-400">
                         <MapPin size={16} className="mr-2" />
                         {exp.location}
                       </div>
                     </div>
                     <div className="mt-4 md:mt-0 text-right">
-                      <Badge className="bg-teal-600/20 text-teal-300 mb-2">
+                      <Badge className="bg-pink-600/20 text-pink-300 mb-2">
                         {exp.type}
                       </Badge>
                       <p className="text-gray-400">{exp.duration}</p>
@@ -320,7 +320,7 @@ const Home = () => {
                   <div className="space-y-3 mb-6">
                     {exp.achievements.map((achievement, i) => (
                       <div key={i} className="flex items-start">
-                        <ChevronRight className="text-teal-400 mt-1 mr-3 flex-shrink-0" size={16} />
+                        <ChevronRight className="text-pink-400 mt-1 mr-3 flex-shrink-0" size={16} />
                         <p className="text-gray-300">{achievement}</p>
                       </div>
                     ))}
@@ -328,7 +328,7 @@ const Home = () => {
                   
                   <div className="flex flex-wrap gap-2">
                     {exp.technologies.map((tech, i) => (
-                      <Badge key={i} variant="outline" className="border-cyan-400 text-cyan-300">
+                      <Badge key={i} variant="outline" className="border-orange-400 text-orange-300">
                         {tech}
                       </Badge>
                     ))}
