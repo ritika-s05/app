@@ -153,7 +153,7 @@ const Home = () => {
 
       {/* Hero Section */}
       <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-pink-500/10 to-orange-500/10"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-pink-600/10 to-orange-500/10"></div>
         <div className="max-w-7xl mx-auto px-6 text-center relative z-10">
           <div className="mb-8 animate-fade-in">
             <img
