@@ -579,7 +579,7 @@ const Home = () => {
                   </div>
                   <Button
                     type="submit"
-                    className="w-full bg-teal-600 hover:bg-teal-700 text-white"
+                    className="w-full bg-gradient-to-r from-pink-600 to-orange-600 hover:from-pink-700 hover:to-orange-700 text-white shadow-lg shadow-pink-500/25"
                   >
                     Send Message
                   </Button>
