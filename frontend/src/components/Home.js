@@ -344,7 +344,7 @@ const Home = () => {
       <section id="projects" className="py-20 bg-gray-800/50">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-4xl font-bold text-center mb-16">
-            Featured <span className="text-pink-400">Projects</span>
+            Featured <span className="text-pink-300">Projects</span>
           </h2>
           
           <Tabs defaultValue="all" className="mb-8">
