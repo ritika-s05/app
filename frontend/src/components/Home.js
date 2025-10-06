@@ -444,7 +444,7 @@ const Home = () => {
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div>
               <h3 className="text-2xl font-semibold mb-6 flex items-center">
-                <BookOpen className="text-teal-400 mr-3" />
+                <BookOpen className="text-pink-400 mr-3" />
                 Publications
               </h3>
               {mockData.publications.map((pub, index) => (
