@@ -191,7 +191,7 @@ const Home = () => {
             <Button
               onClick={downloadResume}
               variant="outline"
-              className="border-pink-400 text-pink-400 hover:bg-pink-400 hover:text-black px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300"
+              className="border-pink-300 text-pink-300 hover:bg-pink-300 hover:text-black px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300"
             >
               <Download className="mr-2" size={20} />
               Download Resume
