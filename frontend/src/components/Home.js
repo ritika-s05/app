@@ -410,18 +410,18 @@ const Home = () => {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {Object.entries(mockData.skills).map(([category, data], index) => (
-              <Card key={category} className="bg-gray-900/50 border-gray-700 hover:border-teal-500/50 transition-colors">
+              <Card key={category} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-colors hover:shadow-lg hover:shadow-pink-500/10">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold text-white mb-4">{category}</h3>
                   <div className="space-y-4">
                     <div className="flex justify-between items-center">
                       <span className="text-gray-300">Proficiency</span>
-                      <span className="text-teal-400 font-semibold">{data.level}%</span>
+                      <span className="text-pink-400 font-semibold">{data.level}%</span>
                     </div>
                     <Progress value={data.level} className="h-2" />
                     <div className="flex flex-wrap gap-2 mt-4">
                       {data.items.map((item, i) => (
-                        <Badge key={i} variant="outline" className="border-teal-400 text-teal-300 text-xs">
+                        <Badge key={i} variant="outline" className="border-pink-400 text-pink-300 text-xs">
                           {item}
                         </Badge>
                       ))}
