@@ -278,7 +278,7 @@ const Home = () => {
               <h3 className="text-2xl font-semibold mb-6 mt-8">Personal Interests</h3>
               <div className="flex flex-wrap gap-3">
                 {mockData.interests.map((interest, index) => (
-                  <Badge key={index} className="bg-teal-600/20 text-teal-300 hover:bg-teal-600/30 transition-colors">
+                  <Badge key={index} className="bg-pink-600/20 text-pink-300 hover:bg-pink-600/30 transition-colors">
                     <Sparkles className="mr-2" size={16} />
                     {interest}
                   </Badge>
