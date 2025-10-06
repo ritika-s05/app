@@ -100,7 +100,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex justify-between items-center h-16">
             <div 
-              className="text-2xl font-bold text-pink-400 cursor-pointer hover:text-pink-300 transition-colors"
+              className="text-2xl font-bold text-pink-300 cursor-pointer hover:text-pink-200 transition-colors"
               onClick={() => scrollToSection('hero')}
             >
               RS
@@ -112,8 +112,8 @@ const Home = () => {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className={`transition-colors hover:text-pink-400 ${
-                    activeSection === item.id ? 'text-pink-400' : 'text-gray-300'
+                  className={`transition-colors hover:text-pink-300 ${
+                    activeSection === item.id ? 'text-pink-300' : 'text-gray-300'
                   }`}
                 >
                   {item.label}
