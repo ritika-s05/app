@@ -200,9 +200,9 @@ const Home = () => {
         </div>
         
         {/* Floating Elements */}
-        <div className="absolute top-20 left-10 w-20 h-20 bg-pink-500/20 rounded-full blur-xl animate-float"></div>
+        <div className="absolute top-20 left-10 w-20 h-20 bg-pink-600/20 rounded-full blur-xl animate-float"></div>
         <div className="absolute bottom-20 right-10 w-32 h-32 bg-orange-500/20 rounded-full blur-xl animate-float-delay"></div>
-        <div className="absolute top-1/2 right-20 w-16 h-16 bg-pink-400/30 rounded-full blur-lg animate-float"></div>
+        <div className="absolute top-1/2 right-20 w-16 h-16 bg-pink-500/30 rounded-full blur-lg animate-float"></div>
       </section>
 
       {/* About Section */}
