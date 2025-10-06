@@ -129,7 +129,7 @@ export const mockData = {
       category: "IoT/Analytics",
       description: "IoT-enabled farming system with real-time data analytics, sensor integration, and automated monitoring for urban agriculture",
       technologies: ["IoT", "Data Analytics", "Sensors", "Python"],
-      image: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&h=400&fit=crop",
+      image: "https://images.unsplash.com/photo-1632173068638-f9f51ab5ddf8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxJb1QlMjBhZ3JpY3VsdHVyZSUyMHNlbnNvcnN8ZW58MHx8fHwxNzU5Nzg2NTc2fDA&ixlib=rb-4.1.0&q=85",
       github: "#",
       demo: "#",
       featured: false
