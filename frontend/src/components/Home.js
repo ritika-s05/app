@@ -254,7 +254,7 @@ const Home = () => {
             <div className="space-y-6">
               <h3 className="text-2xl font-semibold mb-6">Education</h3>
               {mockData.education.map((edu, index) => (
-                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-colors">
+                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-colors">
                   <CardContent className="p-6">
                     <h4 className="text-xl font-semibold text-pink-400 mb-2">{edu.degree}</h4>
                     <p className="text-gray-300 mb-2">{edu.institution}</p>
