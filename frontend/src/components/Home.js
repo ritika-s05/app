@@ -96,11 +96,11 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-black/90 backdrop-blur-md border-b border-teal-500/20 z-50">
+      <nav className="fixed top-0 w-full bg-black/90 backdrop-blur-md border-b border-pink-500/20 z-50">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex justify-between items-center h-16">
             <div 
-              className="text-2xl font-bold text-teal-400 cursor-pointer hover:text-teal-300 transition-colors"
+              className="text-2xl font-bold text-pink-400 cursor-pointer hover:text-pink-300 transition-colors"
               onClick={() => scrollToSection('hero')}
             >
               RS
@@ -112,8 +112,8 @@ const Home = () => {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className={`transition-colors hover:text-teal-400 ${
-                    activeSection === item.id ? 'text-teal-400' : 'text-gray-300'
+                  className={`transition-colors hover:text-pink-400 ${
+                    activeSection === item.id ? 'text-pink-400' : 'text-gray-300'
                   }`}
                 >
                   {item.label}
@@ -132,14 +132,14 @@ const Home = () => {
 
           {/* Mobile Navigation */}
           {isMenuOpen && (
-            <div className="md:hidden bg-black/95 border-t border-teal-500/20">
+            <div className="md:hidden bg-black/95 border-t border-pink-500/20">
               <div className="py-4 space-y-2">
                 {navItems.map((item) => (
                   <button
                     key={item.id}
                     onClick={() => scrollToSection(item.id)}
-                    className={`block w-full text-left px-4 py-2 transition-colors hover:text-teal-400 ${
-                      activeSection === item.id ? 'text-teal-400' : 'text-gray-300'
+                    className={`block w-full text-left px-4 py-2 transition-colors hover:text-pink-400 ${
+                      activeSection === item.id ? 'text-pink-400' : 'text-gray-300'
                     }`}
                   >
                     {item.label}
