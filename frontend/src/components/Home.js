@@ -153,26 +153,26 @@ const Home = () => {
 
       {/* Hero Section */}
       <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-teal-500/10 to-cyan-500/10"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-pink-500/10 to-orange-500/10"></div>
         <div className="max-w-7xl mx-auto px-6 text-center relative z-10">
           <div className="mb-8 animate-fade-in">
             <img
               src={mockData.personal.image}
               alt={mockData.personal.name}
-              className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-teal-400 shadow-2xl hover:scale-105 transition-transform duration-300"
+              className="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-pink-400 shadow-2xl shadow-pink-500/20 hover:scale-105 transition-transform duration-300"
             />
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-slide-up">
             <span className="text-white">{mockData.personal.name.split(' ')[0]}</span>{' '}
-            <span className="text-teal-400">{mockData.personal.name.split(' ')[1]}</span>
+            <span className="text-pink-400">{mockData.personal.name.split(' ')[1]}</span>
           </h1>
           
           <h2 className="text-2xl md:text-4xl text-gray-300 mb-4 animate-slide-up-delay">
             {mockData.personal.title}
           </h2>
           
-          <p className="text-xl text-teal-300 mb-8 animate-slide-up-delay-2">
+          <p className="text-xl text-pink-300 mb-8 animate-slide-up-delay-2">
             {mockData.personal.tagline}
           </p>
           
@@ -183,7 +183,7 @@ const Home = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up-delay-4">
             <Button 
               onClick={() => scrollToSection('projects')}
-              className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300"
+              className="bg-gradient-to-r from-pink-600 to-orange-600 hover:from-pink-700 hover:to-orange-700 text-white px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300 shadow-lg shadow-pink-500/25"
             >
               View My Work
               <ChevronRight className="ml-2" size={20} />
@@ -191,7 +191,7 @@ const Home = () => {
             <Button
               onClick={downloadResume}
               variant="outline"
-              className="border-teal-400 text-teal-400 hover:bg-teal-400 hover:text-black px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300"
+              className="border-pink-400 text-pink-400 hover:bg-pink-400 hover:text-black px-8 py-3 text-lg transform hover:scale-105 transition-all duration-300"
             >
               <Download className="mr-2" size={20} />
               Download Resume
@@ -200,8 +200,9 @@ const Home = () => {
         </div>
         
         {/* Floating Elements */}
-        <div className="absolute top-20 left-10 w-20 h-20 bg-teal-500/20 rounded-full blur-xl animate-float"></div>
-        <div className="absolute bottom-20 right-10 w-32 h-32 bg-cyan-500/20 rounded-full blur-xl animate-float-delay"></div>
+        <div className="absolute top-20 left-10 w-20 h-20 bg-pink-500/20 rounded-full blur-xl animate-float"></div>
+        <div className="absolute bottom-20 right-10 w-32 h-32 bg-orange-500/20 rounded-full blur-xl animate-float-delay"></div>
+        <div className="absolute top-1/2 right-20 w-16 h-16 bg-pink-400/30 rounded-full blur-lg animate-float"></div>
       </section>
 
       {/* About Section */}
