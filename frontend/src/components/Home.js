@@ -465,9 +465,9 @@ const Home = () => {
                 Achievements
               </h3>
               {mockData.achievements.map((achievement, index) => (
-                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-cyan-500/50 transition-colors mb-4">
+                <Card key={index} className="bg-gray-900/50 border-gray-700 hover:border-orange-500/50 transition-colors mb-4">
                   <CardContent className="p-6">
-                    <h4 className="text-lg font-semibold text-cyan-400 mb-2">{achievement.title}</h4>
+                    <h4 className="text-lg font-semibold text-orange-400 mb-2">{achievement.title}</h4>
                     <p className="text-gray-300 mb-2">{achievement.organization}</p>
                     <p className="text-gray-400 text-sm mb-3">{achievement.date}</p>
                     <p className="text-gray-300 text-sm">{achievement.description}</p>
