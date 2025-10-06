@@ -138,8 +138,8 @@ const Home = () => {
                   <button
                     key={item.id}
                     onClick={() => scrollToSection(item.id)}
-                    className={`block w-full text-left px-4 py-2 transition-colors hover:text-pink-400 ${
-                      activeSection === item.id ? 'text-pink-400' : 'text-gray-300'
+                    className={`block w-full text-left px-4 py-2 transition-colors hover:text-pink-300 ${
+                      activeSection === item.id ? 'text-pink-300' : 'text-gray-300'
                     }`}
                   >
                     {item.label}
