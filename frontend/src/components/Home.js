@@ -461,7 +461,7 @@ const Home = () => {
             
             <div>
               <h3 className="text-2xl font-semibold mb-6 flex items-center">
-                <Award className="text-cyan-400 mr-3" />
+                <Award className="text-orange-400 mr-3" />
                 Achievements
               </h3>
               {mockData.achievements.map((achievement, index) => (
