@@ -525,20 +525,20 @@ const Home = () => {
               
               <div className="space-y-4">
                 <div className="flex items-center">
-                  <Mail className="text-teal-400 mr-4" size={20} />
+                  <Mail className="text-pink-400 mr-4" size={20} />
                   <span className="text-gray-300">{mockData.personal.email}</span>
                 </div>
                 <div className="flex items-center">
-                  <Phone className="text-teal-400 mr-4" size={20} />
+                  <Phone className="text-pink-400 mr-4" size={20} />
                   <span className="text-gray-300">{mockData.personal.phone}</span>
                 </div>
                 <div className="flex items-center">
-                  <MapPin className="text-teal-400 mr-4" size={20} />
+                  <MapPin className="text-pink-400 mr-4" size={20} />
                   <span className="text-gray-300">{mockData.personal.location}</span>
                 </div>
                 <div className="flex items-center">
-                  <Linkedin className="text-teal-400 mr-4" size={20} />
-                  <a href={mockData.personal.linkedin} className="text-gray-300 hover:text-teal-400 transition-colors">
+                  <Linkedin className="text-pink-400 mr-4" size={20} />
+                  <a href={mockData.personal.linkedin} className="text-gray-300 hover:text-pink-400 transition-colors">
                     LinkedIn Profile
                   </a>
                 </div>
