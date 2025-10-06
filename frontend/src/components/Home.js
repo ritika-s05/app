@@ -512,7 +512,7 @@ const Home = () => {
       <section id="contact" className="py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-4xl font-bold text-center mb-16">
-            Get In <span className="text-pink-400">Touch</span>
+            Get In <span className="text-pink-300">Touch</span>
           </h2>
           
           <div className="grid md:grid-cols-2 gap-12">
