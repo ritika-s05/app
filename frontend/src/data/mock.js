@@ -219,18 +219,25 @@ export const mockData = {
 
   testimonials: [
     {
-      name: "Dr. Sarah Johnson",
-      role: "Professor, Data Science",
-      company: "CSULB",
-      text: "Ritika demonstrates exceptional analytical skills and innovative thinking in AI applications.",
-      image: "https://images.unsplash.com/photo-1494790108755-2616b612b442?w=100&h=100&fit=crop&crop=face"
+      name: "Niraj Lunavat",
+      role: "AI Research Lead",
+      company: "AI India Innovations",
+      text: "Ritika's work on computer vision and gas-cylinder detection was exceptional. Her ability to reduce false detections by 78% through model tuning demonstrates her deep understanding of AI optimization.",
+      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
     },
     {
-      name: "Michael Chen", 
-      role: "Senior Data Scientist",
-      company: "Tech Innovations",
-      text: "Her work on predictive modeling and machine learning is truly impressive and impactful.",
+      name: "Daniel Dominguez", 
+      role: "Senior Data Analyst",
+      company: "Mutual Groups",
+      text: "Working with Ritika on data audits and AI research projects has been remarkable. Her analytical skills and attention to detail in financial data analysis are outstanding.",
       image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+    },
+    {
+      name: "Prof. Siddharth",
+      role: "Professor & Research Supervisor",
+      company: "Vishwakarma Institute of Technology",
+      text: "Ritika's dedication to AI/ML research during her final year project was exemplary. Her published research work reflects her strong technical foundation and research capabilities.",
+      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=100&h=100&fit=crop&crop=face"
     }
   ]
 };
