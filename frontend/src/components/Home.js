@@ -542,7 +542,7 @@ const Home = () => {
                     <Progress value={data.level} className="h-2" />
                     <div className="flex flex-wrap gap-2 mt-4">
                       {data.items.map((item, i) => (
-                        <Badge key={i} variant="outline" className="border-pink-400 text-pink-300 text-xs">
+                        <Badge key={i} variant="outline" className="border-pink-300 text-pink-200 text-xs">
                           {item}
                         </Badge>
                       ))}
