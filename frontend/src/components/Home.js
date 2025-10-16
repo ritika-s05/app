@@ -358,7 +358,7 @@ const Home = () => {
             <TabsContent value="all">
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {mockData.projects.map((project) => (
-                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
+                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
                     <div className="relative overflow-hidden">
                       <img
                         src={project.image}
@@ -371,7 +371,7 @@ const Home = () => {
                       </Badge>
                     </div>
                     <CardContent className="p-6">
-                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-400 transition-colors">
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-300 transition-colors">
                         {project.title}
                       </h3>
                       <p className="text-gray-300 mb-4 line-clamp-3">{project.description}</p>
@@ -383,7 +383,136 @@ const Home = () => {
                         ))}
                       </div>
                       <div className="flex justify-between">
-                        <Button variant="ghost" size="sm" className="text-pink-400 hover:text-pink-300">
+                        <Button variant="ghost" size="sm" className="text-pink-300 hover:text-pink-200">
+                          <Github className="mr-2" size={16} />
+                          Code
+                        </Button>
+                        <Button variant="ghost" size="sm" className="text-orange-400 hover:text-orange-300">
+                          <ExternalLink className="mr-2" size={16} />
+                          Demo
+                        </Button>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </TabsContent>
+            
+            <TabsContent value="AI/ML">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {mockData.projects.filter(project => project.category === "AI/ML" || project.category === "AI/NLP").map((project) => (
+                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
+                    <div className="relative overflow-hidden">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                      <Badge className={`absolute top-4 right-4 ${project.featured ? 'bg-pink-600' : 'bg-gray-600'}`}>
+                        {project.category}
+                      </Badge>
+                    </div>
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-300 transition-colors">
+                        {project.title}
+                      </h3>
+                      <p className="text-gray-300 mb-4 line-clamp-3">{project.description}</p>
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {project.technologies.slice(0, 3).map((tech, i) => (
+                          <Badge key={i} variant="secondary" className="bg-gray-800 text-gray-300 text-xs">
+                            {tech}
+                          </Badge>
+                        ))}
+                      </div>
+                      <div className="flex justify-between">
+                        <Button variant="ghost" size="sm" className="text-pink-300 hover:text-pink-200">
+                          <Github className="mr-2" size={16} />
+                          Code
+                        </Button>
+                        <Button variant="ghost" size="sm" className="text-orange-400 hover:text-orange-300">
+                          <ExternalLink className="mr-2" size={16} />
+                          Demo
+                        </Button>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </TabsContent>
+            
+            <TabsContent value="Analytics">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {mockData.projects.filter(project => project.category === "ML/Analytics" || project.category === "Business Analytics" || project.category === "IoT/Analytics").map((project) => (
+                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
+                    <div className="relative overflow-hidden">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                      <Badge className={`absolute top-4 right-4 ${project.featured ? 'bg-pink-600' : 'bg-gray-600'}`}>
+                        {project.category}
+                      </Badge>
+                    </div>
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-300 transition-colors">
+                        {project.title}
+                      </h3>
+                      <p className="text-gray-300 mb-4 line-clamp-3">{project.description}</p>
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {project.technologies.slice(0, 3).map((tech, i) => (
+                          <Badge key={i} variant="secondary" className="bg-gray-800 text-gray-300 text-xs">
+                            {tech}
+                          </Badge>
+                        ))}
+                      </div>
+                      <div className="flex justify-between">
+                        <Button variant="ghost" size="sm" className="text-pink-300 hover:text-pink-200">
+                          <Github className="mr-2" size={16} />
+                          Code
+                        </Button>
+                        <Button variant="ghost" size="sm" className="text-orange-400 hover:text-orange-300">
+                          <ExternalLink className="mr-2" size={16} />
+                          Demo
+                        </Button>
+                      </div>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </TabsContent>
+            
+            <TabsContent value="Visualization">
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {mockData.projects.filter(project => project.category === "Data Visualization").map((project) => (
+                  <Card key={project.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-all duration-300 hover:transform hover:scale-105 hover:shadow-lg hover:shadow-pink-500/10 group">
+                    <div className="relative overflow-hidden">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                      <Badge className={`absolute top-4 right-4 ${project.featured ? 'bg-pink-600' : 'bg-gray-600'}`}>
+                        {project.category}
+                      </Badge>
+                    </div>
+                    <CardContent className="p-6">
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-300 transition-colors">
+                        {project.title}
+                      </h3>
+                      <p className="text-gray-300 mb-4 line-clamp-3">{project.description}</p>
+                      <div className="flex flex-wrap gap-2 mb-4">
+                        {project.technologies.slice(0, 3).map((tech, i) => (
+                          <Badge key={i} variant="secondary" className="bg-gray-800 text-gray-300 text-xs">
+                            {tech}
+                          </Badge>
+                        ))}
+                      </div>
+                      <div className="flex justify-between">
+                        <Button variant="ghost" size="sm" className="text-pink-300 hover:text-pink-200">
                           <Github className="mr-2" size={16} />
                           Code
                         </Button>
