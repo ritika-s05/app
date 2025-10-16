@@ -95,7 +95,7 @@ const Home = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-black text-white">
       {/* Navigation */}
-      <nav className="fixed top-0 w-full bg-black/90 backdrop-blur-md border-b border-pink-500/20 z-50">
+      <nav className="fixed top-0 w-full bg-black/90 backdrop-blur-md border-b border-pink-600/20 z-50">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex justify-between items-center h-16">
             <div 
