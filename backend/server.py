@@ -35,6 +35,89 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+# Portfolio Models
+class ContactForm(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    name: str
+    email: EmailStr
+    message: str
+    status: str = "new"  # new, read, responded
+    created_at: datetime = Field(default_factory=datetime.utcnow)
+
+class ContactFormCreate(BaseModel):
+    name: str
+    email: EmailStr
+    message: str
+
+class PersonalInfo(BaseModel):
+    name: str
+    title: str
+    tagline: str
+    description: str
+    email: EmailStr
+    linkedin: str
+    github: str
+    location: str
+    image: str
+
+class Experience(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    company: str
+    location: str
+    duration: str
+    type: str
+    achievements: List[str]
+    technologies: List[str]
+    order: int = 0
+
+class Project(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    category: str
+    description: str
+    technologies: List[str]
+    image: str
+    github: str
+    demo: str
+    featured: bool = False
+    order: int = 0
+
+class Skill(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    category: str
+    items: List[str]
+    level: int
+    order: int = 0
+
+class Publication(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    journal: str
+    date: str
+    description: str
+
+class Achievement(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    title: str
+    organization: str
+    date: str
+    description: str
+
+class Education(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    degree: str
+    institution: str
+    duration: str
+    gpa: str
+    coursework: List[str]
+
+class PageVisit(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    page: str
+    user_agent: Optional[str] = None
+    timestamp: datetime = Field(default_factory=datetime.utcnow)
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
