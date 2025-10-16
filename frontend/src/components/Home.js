@@ -289,12 +289,12 @@ const Home = () => {
           
           <div className="space-y-8">
             {mockData.experience.map((exp, index) => (
-              <Card key={exp.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-500/50 transition-all duration-300 hover:transform hover:scale-[1.02] hover:shadow-lg hover:shadow-pink-500/10">
+              <Card key={exp.id} className="bg-gray-900/50 border-gray-700 hover:border-pink-600/50 transition-all duration-300 hover:transform hover:scale-[1.02] hover:shadow-lg hover:shadow-pink-500/10">
                 <CardContent className="p-8">
                   <div className="flex flex-col md:flex-row md:items-center justify-between mb-6">
                     <div>
                       <h3 className="text-2xl font-bold text-white mb-2">{exp.title}</h3>
-                      <p className="text-xl text-pink-400 mb-1">{exp.company}</p>
+                      <p className="text-xl text-pink-300 mb-1">{exp.company}</p>
                       <div className="flex items-center text-gray-400">
                         <MapPin size={16} className="mr-2" />
                         {exp.location}
