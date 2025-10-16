@@ -601,7 +601,7 @@ const Home = () => {
           {/* Testimonials */}
           <div>
             <h3 className="text-2xl font-semibold mb-8 flex items-center justify-center">
-              <Users className="text-pink-400 mr-3" />
+              <Users className="text-pink-300 mr-3" />
               Testimonials
             </h3>
             <div className="grid md:grid-cols-2 gap-8">
