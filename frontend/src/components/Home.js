@@ -311,7 +311,7 @@ const Home = () => {
                   <div className="space-y-3 mb-6">
                     {exp.achievements.map((achievement, i) => (
                       <div key={i} className="flex items-start">
-                        <ChevronRight className="text-pink-400 mt-1 mr-3 flex-shrink-0" size={16} />
+                        <ChevronRight className="text-pink-300 mt-1 mr-3 flex-shrink-0" size={16} />
                         <p className="text-gray-300">{achievement}</p>
                       </div>
                     ))}
