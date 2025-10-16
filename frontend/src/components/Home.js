@@ -301,7 +301,7 @@ const Home = () => {
                       </div>
                     </div>
                     <div className="mt-4 md:mt-0 text-right">
-                      <Badge className="bg-pink-600/20 text-pink-300 mb-2">
+                      <Badge className="bg-pink-700/20 text-pink-200 mb-2">
                         {exp.type}
                       </Badge>
                       <p className="text-gray-400">{exp.duration}</p>
