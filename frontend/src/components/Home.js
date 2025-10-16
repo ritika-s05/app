@@ -626,6 +626,22 @@ const Home = () => {
               ))}
             </div>
           </div>
+          
+          {/* Personal Interests Section */}
+          <div className="mt-16">
+            <h3 className="text-2xl font-semibold mb-8 flex items-center justify-center">
+              <Sparkles className="text-pink-300 mr-3" />
+              Personal Interests & Hobbies
+            </h3>
+            <div className="flex flex-wrap gap-4 justify-center max-w-4xl mx-auto">
+              {mockData.interests.map((interest, index) => (
+                <Badge key={index} className="bg-pink-600/20 text-pink-300 hover:bg-pink-600/30 transition-colors px-4 py-2 text-base">
+                  <Sparkles className="mr-2" size={16} />
+                  {interest}
+                </Badge>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
