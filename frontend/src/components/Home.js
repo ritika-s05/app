@@ -131,7 +131,7 @@ const Home = () => {
 
           {/* Mobile Navigation */}
           {isMenuOpen && (
-            <div className="md:hidden bg-black/95 border-t border-pink-500/20">
+            <div className="md:hidden bg-black/95 border-t border-pink-600/20">
               <div className="py-4 space-y-2">
                 {navItems.map((item) => (
                   <button
