@@ -10,7 +10,6 @@ import { Textarea } from './ui/textarea';
 import { useToast } from '../hooks/use-toast';
 import { 
   Mail, 
-  Phone, 
   MapPin, 
   Linkedin, 
   Github, 
