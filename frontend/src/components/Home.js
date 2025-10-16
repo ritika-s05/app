@@ -537,7 +537,7 @@ const Home = () => {
                   <div className="space-y-4">
                     <div className="flex justify-between items-center">
                       <span className="text-gray-300">Proficiency</span>
-                      <span className="text-pink-400 font-semibold">{data.level}%</span>
+                      <span className="text-pink-300 font-semibold">{data.level}%</span>
                     </div>
                     <Progress value={data.level} className="h-2" />
                     <div className="flex flex-wrap gap-2 mt-4">
