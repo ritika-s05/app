@@ -618,7 +618,7 @@ const Home = () => {
                       <div>
                         <p className="font-semibold text-white">{testimonial.name}</p>
                         <p className="text-gray-400 text-sm">{testimonial.role}</p>
-                        <p className="text-pink-400 text-sm">{testimonial.company}</p>
+                        <p className="text-pink-300 text-sm">{testimonial.company}</p>
                       </div>
                     </div>
                   </CardContent>
