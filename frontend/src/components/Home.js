@@ -729,7 +729,7 @@ const Home = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-black py-8 border-t border-pink-500/20">
+      <footer className="bg-black py-8 border-t border-pink-600/20">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <p className="text-gray-400">
             © 2024 {mockData.personal.name}. Transforming data into intelligent solutions.
