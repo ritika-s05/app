@@ -8,7 +8,7 @@ export const mockData = {
     phone: "(818)-319-7925",
     linkedin: "https://www.linkedin.com/in/ritikaa-s",
     location: "California, USA",
-    image: "https://images.unsplash.com/photo-1494790108755-2616b612b442?w=400&h=400&fit=crop&crop=face"
+    image: "https://customer-assets.emergentagent.com/job_analytics-craft/artifacts/ffhuuwzv_WhatsApp%20Image%202025-10-15%20at%2021.17.02.jpeg"
   },
   
   experience: [
