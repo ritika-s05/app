@@ -5,8 +5,8 @@ export const mockData = {
     tagline: "Transforming Data into Intelligent Solutions",
     description: "Passionate AI-Data enthusiast with 2+ years of professional experience, building intelligent systems that help companies make data-driven, AI-powered decisions.",
     email: "sisodiyaa.ritikaa@gmail.com",
-    phone: "(818)-319-7925",
     linkedin: "https://www.linkedin.com/in/ritikaa-s",
+    github: "https://github.com/ritika-sisodiya",
     location: "California, USA",
     image: "https://customer-assets.emergentagent.com/job_analytics-craft/artifacts/ffhuuwzv_WhatsApp%20Image%202025-10-15%20at%2021.17.02.jpeg"
   },
