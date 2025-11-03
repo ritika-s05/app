@@ -227,7 +227,7 @@ const Home = () => {
               </p>
               
               <p className="text-gray-300 text-lg leading-relaxed">
-                With 2+ years of professional experience across financial services, product analytics, and AI research, I've developed expertise in building scalable data solutions that drive business impact.
+                As a recent graduate with hands-on experience across financial services, product analytics, and AI research, I've developed expertise in building scalable data solutions that drive business impact through innovative technology applications.
               </p>
               
               <div className="grid grid-cols-2 gap-4 mt-8">
