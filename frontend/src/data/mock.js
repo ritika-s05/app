@@ -33,31 +33,23 @@ export const mockData = {
       technologies: ["Python", "SQL", "CRM Automation", "Data Analytics"]
     },
     {
-      id: 2,
+      id: 3,
       title: "Product Market Analyst",
       company: "Bynry, Inc",
       location: "Pune, India",
       duration: "Jan 2024 – June 2024",
       type: "Data Analytics & BI",
-      achievements: [
-        "Analyzed 12,000+ records with predictive modeling, A/B testing, and causal inference, boosting targeting precision by 78%",
-        "Built BI dashboards and self-serve analytics (Python, Tableau) to inform product and marketing decisions",
-        "Executed SQL-driven segmentation and statistical analysis to identify high-value cohorts, driving 40% revenue growth"
-      ],
+      description: "Analyzed over 12,000 records using advanced predictive modeling, A/B testing, and causal inference methodologies, resulting in a 78% improvement in targeting precision. Built comprehensive BI dashboards and self-serve analytics platforms using Python and Tableau to inform critical product and marketing decisions. Executed SQL-driven customer segmentation and statistical analysis to identify high-value cohorts, contributing to a 40% revenue growth through data-driven strategic initiatives.",
       technologies: ["Python", "Tableau", "SQL", "Predictive Modeling", "A/B Testing"]
     },
     {
-      id: 3,
+      id: 4,
       title: "Artificial Intelligence Researcher",
       company: "AI India Innovations",
       location: "Pune, India",
       duration: "June 2023 – Dec 2023",
       type: "AI/ML Research",
-      achievements: [
-        "Developed real-time gas-cylinder detection using computer vision (CNNs, NVIDIA video analytics), achieving 90% detection accuracy",
-        "Reduced false detections by 78% via model tuning and LLM-assisted validation, improving industrial automation reliability",
-        "Delivered technical documentation and exec readouts to align AI strategy, adoption, and roadmap"
-      ],
+      description: "Developed and implemented real-time gas-cylinder detection systems using advanced computer vision techniques, CNNs, and NVIDIA video analytics, achieving 90% detection accuracy in industrial environments. Reduced false detection rates by 78% through sophisticated model tuning and LLM-assisted validation processes, significantly improving industrial automation reliability and safety protocols. Delivered comprehensive technical documentation and executive readouts to align AI strategy, adoption frameworks, and implementation roadmaps across the organization.",
       technologies: ["Computer Vision", "CNNs", "NVIDIA Analytics", "PyTorch", "LLM"]
     }
   ],
