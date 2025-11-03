@@ -164,7 +164,7 @@ const Home = () => {
           
           <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-slide-up">
             <span className="text-white">{mockData.personal.name.split(' ')[0]}</span>{' '}
-            <span className="text-pink-300">{mockData.personal.name.split(' ')[1]}</span>
+            <span className="text-white">{mockData.personal.name.split(' ')[1]}</span>
           </h1>
           
           <h2 className="text-2xl md:text-4xl text-gray-300 mb-4 animate-slide-up-delay">
