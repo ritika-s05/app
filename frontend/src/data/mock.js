@@ -14,16 +14,22 @@ export const mockData = {
   experience: [
     {
       id: 1,
+      title: "Statistics Research Student Assistant",
+      company: "California State University Long Beach",
+      location: "Long Beach, CA",
+      duration: "Aug 2024 – Present",
+      type: "Research & Analytics",
+      description: "Performing applied research and instruction in statistical analysis and Python, demonstrating expertise in probability, regression, ANOVA, chi-square, and hypothesis testing. Utilizing Python and Excel-based analytical tools for data modeling, statistical inference, and exploratory data analysis while strengthening advanced quantitative reasoning, computational problem-solving, and data-driven analytical capabilities.",
+      technologies: ["Python", "Statistical Analysis", "Excel", "Data Modeling", "Hypothesis Testing"]
+    },
+    {
+      id: 2,
       title: "IT Business Analyst",
       company: "Mutual Groups",
-      location: "California, USA",
+      location: "California, USA", 
       duration: "May 2025 – Aug 2025",
       type: "Data Analytics & AI",
-      achievements: [
-        "Developed AI-enabled CRM workflow automations using Python and SQL, reducing manual steps and increasing operational efficiency by 73%",
-        "Implemented data wrangling, data auditing, and post-hoc analysis on 3,000+ financial records, improving retention strategies and decision-making by 60%",
-        "Resolved 150+ support tickets at 95% CSAT; fed root-cause insights back into models and roadmaps"
-      ],
+      description: "Developed AI-enabled CRM workflow automations using Python and SQL, significantly reducing manual processes and increasing operational efficiency by 73%. Implemented comprehensive data wrangling, auditing, and post-hoc analysis on over 3,000 financial records, which improved retention strategies and decision-making processes by 60%. Successfully resolved 150+ support tickets maintaining 95% customer satisfaction while feeding root-cause insights back into predictive models and strategic roadmaps.",
       technologies: ["Python", "SQL", "CRM Automation", "Data Analytics"]
     },
     {
