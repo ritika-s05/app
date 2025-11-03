@@ -232,8 +232,8 @@ const Home = () => {
               
               <div className="grid grid-cols-2 gap-4 mt-8">
                 <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-pink-600/20 hover:border-pink-600/40 transition-colors">
-                  <div className="text-3xl font-bold text-pink-300">2+</div>
-                  <div className="text-gray-400">Years Experience</div>
+                  <div className="text-3xl font-bold text-pink-300">New</div>
+                  <div className="text-gray-400">Graduate</div>
                 </div>
                 <div className="text-center p-4 bg-gray-900/50 rounded-lg border border-orange-500/20 hover:border-orange-500/40 transition-colors">
                   <div className="text-3xl font-bold text-orange-400">7+</div>
