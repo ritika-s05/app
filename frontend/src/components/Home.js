@@ -308,13 +308,8 @@ const Home = () => {
                     </div>
                   </div>
                   
-                  <div className="space-y-3 mb-6">
-                    {exp.achievements.map((achievement, i) => (
-                      <div key={i} className="flex items-start">
-                        <ChevronRight className="text-pink-300 mt-1 mr-3 flex-shrink-0" size={16} />
-                        <p className="text-gray-300">{achievement}</p>
-                      </div>
-                    ))}
+                  <div className="mb-6">
+                    <p className="text-gray-300 leading-relaxed">{exp.description}</p>
                   </div>
                   
                   <div className="flex flex-wrap gap-2">
