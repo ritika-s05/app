@@ -1,9 +1,9 @@
 export const mockData = {
   personal: {
     name: "Ritika Sisodiya",
-    title: "AI & Data Engineer",
-    tagline: "Transforming Data into Intelligent Solutions",
-    description: "Passionate AI-Data enthusiast with 2+ years of professional experience, building intelligent systems that help companies make data-driven, AI-powered decisions.",
+    title: "AI, Data Analytics - Science",
+    tagline: "Transforming Data into Intelligent Solutions", 
+    description: "Passionate AI - Data enthusiast, here to build the bridge between technology and businesses by building intelligent systems that help companies make data-driven, AI powered decisions. New Grad with the keenness to learn and adapt up growing technologies and apply my expertise.",
     email: "sisodiyaa.ritikaa@gmail.com",
     linkedin: "https://www.linkedin.com/in/ritikaa-s",
     github: "https://github.com/ritika-s05",
